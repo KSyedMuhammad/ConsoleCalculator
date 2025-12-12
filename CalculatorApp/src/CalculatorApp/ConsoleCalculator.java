@@ -22,7 +22,49 @@ public class ConsoleCalculator {
 			System.out.println("Enter Your Choice: ");
 			choice = sc.nextInt();
 			
-			
+			try {
+				switch(choice) {
+				
+				case 1: 
+					System.out.println("Enter two numbers: ");
+					System.out.println("Result = " +calc.add(sc.nextDouble(), sc.nextDouble()));
+					break;
+				
+				case 2:
+					System.out.println("Enter two numbers: ");
+					System.out.println("Result = " +calc.subtract(sc.nextDouble(), sc.nextDouble()));
+					break;
+				
+				case 3:
+					System.out.println("Enter two numbers: ");
+					System.out.println("Result = " +calc.divide(sc.nextDouble(), sc.nextDouble()));
+					break;
+					
+				case 4:
+					System.out.println("Enter two numbers: ");
+					System.out.println("Result = " +calc.multiply(sc.nextDouble(), sc.nextDouble()));
+					break;
+						
+				case 5:
+					System.out.println("Enter numbers: ");
+					System.out.println("Result = " +calc.squareRoot(sc.nextDouble()));
+					break;
+				
+				case 6: 
+					System.out.println("Enter two numbers: ");
+					System.out.println("Result = "+calc.power(sc.nextDouble(), sc.nextDouble()));
+					break;
+				case 7: 
+					System.out.println("Exiting...");
+					System.exit(0);
+				default:
+                    System.out.println("Invalid choice!");		
+					
+				}
+				
+			}catch(Exception e) {
+				System.out.println("Error: " + e.getMessage());
+			}
 		}
 	}
 }
